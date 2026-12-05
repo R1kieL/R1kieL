@@ -47,4 +47,4 @@ For a randomly shifted Bravais lattice with independent, identically distributed
 
 ## Citing the work
 
-For a manuscript, each repository gives a title-first reference and a link to the tagged PDF. For its verification code, **Cite this repository** provides a versioned software citation. The manuscripts and original figures carry CC BY 4.0, and the Python code carries MIT.
+For a manuscript, each repository gives a title-first reference and an importable `CITATION.bib` pointing to the tagged PDF. For its verification code, **Cite this repository** provides a versioned software citation. The manuscripts and original figures carry CC BY 4.0, and the Python code carries MIT.
