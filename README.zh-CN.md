@@ -1,0 +1,52 @@
+# 理论物理与应用概率
+
+[English](https://github.com/R1kieL) · **简体中文**
+
+目前收录的研究从几个具体问题出发。让搜索者重新出发，找到目标的时间会怎样变化？一个持续衰减的信号在随机脉冲推动下，何时第一次越过阈值？只观察粒子或状态之间的关联，能看出不可逆性或隐藏的晶格秩序吗？
+
+这些工作稿均未署名，推导、写作和代码开发有 OpenAI Codex 参与。每项研究都附有固定版本的英文论文和相应的复核代码。点击「构建记录」可查看默认分支的数值验证、论文编译及运行状态。各稿仍待独立人工同行评阅。
+
+## 搜索与首次越阈
+
+**[不知道目标有多远，该用怎样的重置时钟？](https://github.com/R1kieL/brownian-renewal-resetting)**<br>
+一个布朗粒子在直线上寻找固定目标，每轮搜索都独立抽取重置时间。给定目标距离的正下界后，可以选定同一个重置时钟，使每个允许距离 $x$ 的平均搜索时间都不超过 $4x^2/D$。其中 $D$ 是扩散系数，4 是能保证的最小常数。复核代码用时间积分和空间核两种方法计算搜索时间。
+
+[英文论文 · v0.1](https://github.com/R1kieL/brownian-renewal-resetting/blob/v0.1/output/pdf/robust_resetting.pdf) · [时间积分与空间核复核](https://github.com/R1kieL/brownian-renewal-resetting/blob/v0.1/verify_resetting.py) · [构建记录](https://github.com/R1kieL/brownian-renewal-resetting/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[让一队布朗搜索者定时重新出发，能省多少时间？](https://github.com/R1kieL/collective-brownian-sharp-restart)**<br>
+所有粒子从同一地点独立出发，只要有一颗到达目标，搜索就结束。对任意有限队伍，全队同步重启都有唯一的最优周期。队伍有 50 颗粒子时，即使用上这个周期，节省的时间占自由扩散平均搜索时间的比例也只有约 $7.36\times10^{-23}$。复核代码对尾部的正函数直接积分，算出这个微小差值。
+
+[英文论文 · v0.2](https://github.com/R1kieL/collective-brownian-sharp-restart/blob/v0.2/output/pdf/collective_restart.pdf) · [高精度积分复核](https://github.com/R1kieL/collective-brownian-sharp-restart/blob/v0.2/verify.py) · [构建记录](https://github.com/R1kieL/collective-brownian-sharp-restart/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[随机脉冲何时把信号推过阈值？](https://github.com/R1kieL/erlang-renewal-shot-noise)**<br>
+信号在脉冲之间按指数衰减，每次脉冲的幅度是两个独立同率指数随机变量之和。脉冲间隔独立同分布，并与幅度独立。两个幂级数给出首次越阈时间、触发越阈的脉冲序号和超出阈值的幅度三者的联合变换。直接递推和 60 万条模拟轨迹提供了两种核对方法。
+
+[英文论文 · v0.1](https://github.com/R1kieL/erlang-renewal-shot-noise/blob/v0.1/output/pdf/erlang_passage.pdf) · [递推与轨迹模拟](https://github.com/R1kieL/erlang-renewal-shot-noise/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/erlang-renewal-shot-noise/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## 主动粒子的集体重置
+
+**[弹道前沿空着时，领头粒子落后多远？](https://github.com/R1kieL/run-and-tumble-front-vacancies)**<br>
+一群粒子以固定速率运动、随机反向，并由外部时钟同时送回原点。在平稳观测时刻，若没有粒子占据运动所允许的最右端，领头粒子与这个前沿之间就有一段间隙。若重置间隔服从拉伸指数分布，随着粒子数增多，这段间隙的条件中位数在指数低于 ½ 时趋于无穷，高于 ½ 时趋于零。复核用到单粒子传播子和整群粒子的轨迹模拟。
+
+[英文论文 · v0.1](https://github.com/R1kieL/run-and-tumble-front-vacancies/blob/v0.1/output/pdf/front_vacancies.pdf) · [传播子与轨迹复核](https://github.com/R1kieL/run-and-tumble-front-vacancies/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/run-and-tumble-front-vacancies/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[第一颗粒子碰壁，全群一起重置](https://github.com/R1kieL/first-passage-resetting-telegraph-gas)**<br>
+任一粒子首次碰到右侧墙壁，所有粒子便回到原点并重新选择运动方向。至少有三颗粒子时，系统存在平稳分布。固定墙距并增加粒子数，领头粒子的位置分布趋于原点与墙之间的均匀分布。若墙距随粒子数按对数尺度增长，极限分布取决于增长系数。复核代码统计模拟轨迹在各位置区间的停留时间，检验有限粒子数的结果。
+
+[英文论文 · v0.1](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/blob/v0.1/output/pdf/stationary_leader.pdf) · [平稳分布与停留时间复核](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## 关联、不可逆性与隐藏的秩序
+
+**[只看有限时滞的关联，能推断多少不可逆性？](https://github.com/R1kieL/finite-lag-correlation-asymmetry)**<br>
+在平稳的有限状态马尔可夫跳跃过程中，只要归一化分母非零，微观环路亲和力给出的关联不对称性上界对任意正时滞都成立。五状态环上的有理数界还证实，按固定间隔采样后，某条观测环路的亲和力可以超过原系统的微观环路亲和力。
+
+[英文论文 · v0.2](https://github.com/R1kieL/finite-lag-correlation-asymmetry/blob/v0.2/output/pdf/finite_lag.pdf) · [五状态环的精确界与网络复核](https://github.com/R1kieL/finite-lag-correlation-asymmetry/blob/v0.2/verify.py) · [构建记录](https://github.com/R1kieL/finite-lag-correlation-asymmetry/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[粒子随机偏离格点后，要看几阶关联才能认出晶格？](https://github.com/R1kieL/higher-order-lattice-cloaking)**<br>
+将布拉菲晶格整体随机平移，再让各格点上的粒子独立地按同一分布偏移。两组粒子相隔很远时，要观察到几阶关联才能检出周期信号，由位移分布的特征函数决定。文中的一个一维晶格直到十四阶关联才显出周期性。对于三角晶格，允许任意位移分布时的最小位移代价仍是开放问题。
+
+[英文论文 · v0.2](https://github.com/R1kieL/higher-order-lattice-cloaking/blob/v0.2/output/pdf/lattice_cloaking.pdf) · [有限环计数与积分复核](https://github.com/R1kieL/higher-order-lattice-cloaking/blob/v0.2/verify.py) · [构建记录](https://github.com/R1kieL/higher-order-lattice-cloaking/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## 如何引用
+
+引用论文时，可导入相应仓库的 `CITATION.bib`。条目按论文题名引用，链接指向固定版本的英文 PDF。引用复核代码时，可从仓库的 **Cite this repository** 获取对应版本的 APA 或 BibTeX 条目。论文和原创图采用 CC BY 4.0 许可，Python 代码采用 MIT 许可。
