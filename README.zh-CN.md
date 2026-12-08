@@ -2,9 +2,28 @@
 
 [English](https://github.com/R1kieL) · **简体中文**
 
-目前收录的研究从几个具体问题出发。让搜索者重新出发，找到目标的时间会怎样变化？一个持续衰减的信号在随机脉冲推动下，何时第一次越过阈值？只观察粒子或状态之间的关联，能看出不可逆性或隐藏的晶格秩序吗？
+一次次等待的时间能揭示多少个隐藏状态？有限次量子测量又能分辨几个暗态？这里也收录了关于重启搜索、随机信号首次越阈，以及如何从关联发现不可逆性和隐藏晶格秩序的研究。
 
 这些工作稿均未署名，推导、写作和代码开发有 OpenAI Codex 参与。每项研究都附有固定版本的英文论文和相应的复核代码。点击「构建记录」可查看默认分支的数值验证、论文编译及运行状态。各稿仍待独立人工同行评阅。
+
+## 动力学循环与熵产生
+
+**[一次次周转的用时，能揭示多少个隐藏状态？](https://github.com/R1kieL/turnover-moment-bounds)**<br>
+在只有一个不可逆释放出口的单环中，若等待时间的方差除以均值平方等于 1/2，偏度等于 1.99，这两个总体量合起来至少要求 53 个状态。稿件构造了恰好实现它们的 53 态环，也算出了用这两个样本矩排除 52 态需要的精度。
+
+[英文论文 · v0.1](https://github.com/R1kieL/turnover-moment-bounds/blob/v0.1/output/pdf/turnover_bounds.pdf) · [精确矩与状态数复核](https://github.com/R1kieL/turnover-moment-bounds/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/turnover-moment-bounds/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[什么样的四态环能让熵首达时间的偏度最低？](https://github.com/R1kieL/four-state-entropy-passage)**<br>
+给定正的整圈亲和力，熵首次达到高阈值所需时间的缩放偏度有四条下界分支。最后一个交点约为 7.895864。在它左侧，加快中间态可以逼近下界。从交点起，只有均匀环能用有限正速率达到下界。
+
+[英文论文 · v0.1](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/output/pdf/four_state_skewness.pdf) · [谱公式与提升链复核](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/four-state-entropy-passage/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## 重复测量下的量子动力学
+
+**[有限次数的测量怎样分辨三个暗态？](https://github.com/R1kieL/three-dark-state-recurrence)**<br>
+三个慢衰减率共同决定重启后的平均返回次数和窗口内成功时的条件平均。在一个四能级模型中，两对相位以不同尺度分裂，重启均值从 1 升至 2，出现平台后再升至 4。若每轮最多测量 $T$ 次，整条凹陷的半宽按 $T^{-1/4}$ 缩小。
+
+[英文论文 · v0.1](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/output/pdf/three_dark_states.pdf) · [直接测量与量子更新方程复核](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/three-dark-state-recurrence/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 ## 搜索与首次越阈
 

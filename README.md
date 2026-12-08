@@ -2,9 +2,28 @@
 
 **English** · [简体中文](https://github.com/R1kieL/R1kieL/blob/main/README.zh-CN.md)
 
-Current projects ask how restarting changes the time needed to find a target, when random pulses drive a signal across a threshold, and what correlations reveal about irreversibility or hidden lattice order.
+How many kinetic states can a waiting-time distribution reveal? How many dark states can a finite quantum measurement record resolve? Other projects study search under restart, first passage across a threshold, and how correlations expose irreversibility or hidden lattice order.
 
 The manuscripts are unsigned and were developed with OpenAI Codex. Each entry pairs a versioned paper with the calculation that tests it. The badges link to numerical checks and paper builds on the default branch. Independent human peer review remains open.
+
+## Kinetic cycles and entropy production
+
+**[Counting hidden states from turnover times](https://github.com/R1kieL/turnover-moment-bounds)**<br>
+In a single cycle with one irreversible release, a squared coefficient of variation of 1/2 and a skewness of 1.99 together require at least 53 states. The paper constructs a 53-state cycle with those population moments and quantifies the sampling precision needed to exclude 52 states.
+
+[Paper · v0.1](https://github.com/R1kieL/turnover-moment-bounds/blob/v0.1/output/pdf/turnover_bounds.pdf) · [Exact moment and state-count checks](https://github.com/R1kieL/turnover-moment-bounds/blob/v0.1/verify.py) · [![Build status for turnover-moment-bounds](https://github.com/R1kieL/turnover-moment-bounds/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/turnover-moment-bounds/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[Which four-state ring minimizes entropy first-passage skewness?](https://github.com/R1kieL/four-state-entropy-passage)**<br>
+At fixed positive affinity, the large-threshold skewness has a sharp four-branch lower bound. Below the last crossing, fast intermediate states approach the bound. At and above the crossing, near affinity 7.895864, only a homogeneous ring attains it at finite positive rates.
+
+[Paper · v0.1](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/output/pdf/four_state_skewness.pdf) · [Spectral and lifted-chain checks](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/verify.py) · [![Build status for four-state-entropy-passage](https://github.com/R1kieL/four-state-entropy-passage/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/four-state-entropy-passage/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## Monitored quantum dynamics
+
+**[Resolving three dark states in a finite observation window](https://github.com/R1kieL/three-dark-state-recurrence)**<br>
+Three slow decay rates determine the restarted and conditional mean return counts. In a four-level example with two pairs that split on different scales, the restart mean develops a plateau at two. The overall half width scales as $T^{-1/4}$ with the number of attempts per run.
+
+[Paper · v0.1](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/output/pdf/three_dark_states.pdf) · [Measurement and renewal checks](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/verify.py) · [![Build status for three-dark-state-recurrence](https://github.com/R1kieL/three-dark-state-recurrence/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/three-dark-state-recurrence/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 ## Search and threshold crossing
 
