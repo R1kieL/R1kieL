@@ -2,11 +2,23 @@
 
 [English](https://github.com/R1kieL) · **简体中文**
 
-一次次等待的时间能揭示多少个隐藏状态？有限次量子测量又能分辨几个暗态？这里也收录了关于重启搜索、随机信号首次越阈，以及如何从关联发现不可逆性和隐藏晶格秩序的研究。
+电流涨落能给热力学驱动力设定怎样的下界？从完成一次循环的用时中，能辨认出多少个隐藏状态？这里还收录了重复量子测量、重启搜索、随机信号首次越阈，以及通过关联探测不可逆性和隐藏晶格秩序的研究。
 
 这些工作稿均未署名，推导、写作和代码开发有 OpenAI Codex 参与。每项研究都附有固定版本的英文论文和相应的复核代码。点击「构建记录」可查看默认分支的数值验证、论文编译及运行状态。各稿仍待独立人工同行评阅。
 
-## 动力学循环与熵产生
+## 环上的电流与熵首达时间
+
+**[绕行电流的第三阶累积量何时能与均值异号？](https://github.com/R1kieL/ring-winding-cumulants)**<br>
+在双向马尔可夫单环中，若长时间净绕行数的第三阶累积量与平均电流异号，系统至少有七个状态，整圈亲和力必须超过 $2\pi$。固定为七态时，变号门槛约为 21.48864。稿件还给出了两个高阶电流累积量比值的闭凸包。
+
+[英文论文 · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [有理数证书与变号阈值复核](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[三个首达时间统计量合起来，能识别多少个状态？](https://github.com/R1kieL/ring-passage-cumulants)**<br>
+对整圈亲和力为正的任意有限双向马尔可夫单环，稿件给出了大阈值极限下熵首达时间的缩放偏度和缩放超额峰度的锐界。在一个六态例子中，归一化方差、缩放偏度、缩放超额峰度任取两项都能由某个三态环解释，三项合起来却能排除所有五态及以下的环。
+
+[英文论文 · v0.1](https://github.com/R1kieL/ring-passage-cumulants/blob/v0.1/output/pdf/ring_passage.pdf) · [首达方程与状态数复核](https://github.com/R1kieL/ring-passage-cumulants/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/ring-passage-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## 酶周转与四态特例
 
 **[一次次周转的用时，能揭示多少个隐藏状态？](https://github.com/R1kieL/turnover-moment-bounds)**<br>
 在只有一个不可逆释放出口的单环中，若等待时间的方差除以均值平方等于 1/2，偏度等于 1.99，这两个总体量合起来至少要求 53 个状态。稿件构造了恰好实现它们的 53 态环，也算出了用这两个样本矩排除 52 态需要的精度。

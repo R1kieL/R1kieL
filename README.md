@@ -2,11 +2,23 @@
 
 **English** · [简体中文](https://github.com/R1kieL/R1kieL/blob/main/README.zh-CN.md)
 
-How many kinetic states can a waiting-time distribution reveal? How many dark states can a finite quantum measurement record resolve? Other projects study search under restart, first passage across a threshold, and how correlations expose irreversibility or hidden lattice order.
+How much thermodynamic driving can we infer from current fluctuations? How many hidden states can waiting times reveal? These projects also study repeated quantum measurements, search under restart, threshold crossings, and correlations that reveal irreversibility or hidden lattice order.
 
 The manuscripts are unsigned and were developed with OpenAI Codex. Each entry pairs a versioned paper with the calculation that tests it. The badges link to numerical checks and paper builds on the default branch. Independent human peer review remains open.
 
-## Kinetic cycles and entropy production
+## Currents and entropy first passage on a ring
+
+**[When can a current’s third cumulant have the opposite sign to its mean?](https://github.com/R1kieL/ring-winding-cumulants)**<br>
+On a bidirectional Markov ring, opposite signs of the third long-time winding cumulant and the mean current require at least seven states and a cycle affinity above $2\pi$. For seven states the threshold is about 21.48864. The manuscript also determines the closed convex hull of two higher current cumulant ratios.
+
+[Paper · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [Rational certificates and sign thresholds](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [![Build status for ring-winding-cumulants](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[How many states do three passage statistics reveal together?](https://github.com/R1kieL/ring-passage-cumulants)**<br>
+The manuscript gives sharp upper and lower bounds on scaled entropy first-passage skewness and excess kurtosis for every finite bidirectional Markov ring at positive cycle affinity. In a six-state example, any pair among normalized variance, scaled skewness and scaled excess kurtosis fits a three-state ring. All three together rule out every ring with five or fewer states.
+
+[Paper · v0.1](https://github.com/R1kieL/ring-passage-cumulants/blob/v0.1/output/pdf/ring_passage.pdf) · [Passage equations and state-count checks](https://github.com/R1kieL/ring-passage-cumulants/blob/v0.1/verify.py) · [![Build status for ring-passage-cumulants](https://github.com/R1kieL/ring-passage-cumulants/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/ring-passage-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+## Enzyme turnover and the four-state case
 
 **[Counting hidden states from turnover times](https://github.com/R1kieL/turnover-moment-bounds)**<br>
 In a single cycle with one irreversible release, a squared coefficient of variation of 1/2 and a skewness of 1.99 together require at least 53 states. The paper constructs a 53-state cycle with those population moments and quantifies the sampling precision needed to exclude 52 states.
