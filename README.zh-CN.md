@@ -13,14 +13,33 @@
 
 [完整区域 · v0.2](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/output/pdf/region.pdf) · [凸包与阈值 · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [精确判定](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/exact.py) · [阈值复核](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-**[从一条边的电流可以反推多少个隐藏状态？](https://github.com/R1kieL/cycle-current-synthesis)**<br>
-在环上接可逆树时，第一篇用矩问题判断给定的电流累积量能否实现。第二篇研究驱动力可选时，全图最少需要多少状态。以 $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,1/100,-3/20)$ 为例，最短环有 42 个位置，还要 29 个支路状态。把环加长到 46 个位置，只要再挂 12 片叶子，总数就降到了最低的 58 态。
+---
 
-v0.3 新增三篇工作稿。一对网络在所有稳态时间窗内产生完全相同的记录分布，允许任意拓扑时最少六态，限制为单环则最少七态。另一例中，固定亲和力后再限制每态的总离开速率，最小规模从五态升至七态。第三篇研究有限观测。在给定的判别问题中，若各支路回到环上的平均用时不超过 $T$，小网络确实最多六态时需要 $T^2$ 量级的观测时间。若只要求前四阶累积量存在六态解释，所需时间升至 $T^4$ 量级。
+**[一条电流，三个问题](https://github.com/R1kieL/cycle-current-synthesis)** · [8 页英文图解](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/output/pdf/guide.pdf) · [按方向下载](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.1) · [复现实验](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/reproduce.md) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-[同一记录分布的两种最小网络](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [固定亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [观测时间](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [三稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [对抗性审查](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [v0.3 发布包](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3)
+**[给定电流涨落，最少需要多少个状态？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/size.md)**<br>
+环长一点，总状态数反而能少一些。在一组给定前四阶累积量的例子中，最短环有 42 个站点，还要 29 个支路状态。把环加长到 46 站，只需再挂 12 片叶子，总数就降到最低的 58 态。另一例中，限制总离开速率会把最小规模从五态提高到七态。
 
-[最少总状态数 · v0.2](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [最少总数复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [环长与亲和力 · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [特例复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [完整复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
+[环长与亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [最少总状态数](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [固定亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [状态数资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/size.zip)
+
+**[两个不同的网络，能产生完全相同的观测规律吗？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/topology.md)**<br>
+只观察一个通道，六态双环与七态单环在任意长度的稳态窗口中，跨越时刻和方向的联合分布完全一致。允许任意拓扑时最少六态，限定带树单环时最少七态。
+
+[完整记录与拓扑](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [精确速率](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/fixed/data/marked-pair.json) · [拓扑资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/topology.zip)
+
+**[要观察多久才能区分隐藏结构？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/time.md)**<br>
+设每个支路状态回到环上的平均用时不超过 $T$。在给定的判别问题中，若小网络实际最多六态，达到固定错误率需要 $T^2$ 量级的观测时间。若只要求前四阶累积量能用六态解释，所需时间升至 $T^4$ 量级。
+
+[观测时间](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [对抗性审查](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [观测时间资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/time.zip)
+
+<details>
+<summary>原始版本与计算细节</summary>
+
+[三稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [v0.3 发布包](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3) · [最少总数复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [特例复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [初稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py)
+
+</details>
+
+---
 
 **[三个首达时间统计量合起来，能识别多少个状态？](https://github.com/R1kieL/ring-passage-cumulants)**<br>
 对整圈亲和力为正的任意有限双向马尔可夫单环，稿件给出了大阈值极限下熵首达时间的缩放偏度和缩放超额峰度的锐界。在一个六态例子中，归一化方差、缩放偏度、缩放超额峰度任取两项都能由某个三态环解释，三项合起来却能排除所有五态及以下的环。

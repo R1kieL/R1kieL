@@ -13,14 +13,33 @@ The first paper gives the convex hull and sign thresholds for bidirectional Mark
 
 [Exact region · v0.2](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/output/pdf/region.pdf) · [Hull and thresholds · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [Exact decisions](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/exact.py) · [Threshold checks](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [![Reproduction checks for ring-winding-cumulants](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-**[How many states can one current reveal?](https://github.com/R1kieL/cycle-current-synthesis)**<br>
-A moment test characterizes which current cumulants can arise from a ring with reversible trees. The follow-up counts the fewest states needed at free positive affinity. At $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,1/100,-3/20)$ the shortest ring has 42 sites and needs 29 more states. A ring of 46 sites and 12 leaves gives the minimum total of 58.
+---
 
-Three new studies in v0.3 separate topology, rates and observation time. One stationary record law requires six states with general topology and seven on a single cycle. In another example, a ceiling on escape rates raises the minimum from five to seven at fixed affinity. In a separated test with mean return times bounded by $T$, observation takes order $T^2$ when the null has at most six actual states. It takes order $T^4$ when only the first four cumulants must admit a six-state explanation.
+**[One current, three questions](https://github.com/R1kieL/cycle-current-synthesis)** · [8-page illustrated guide](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/output/pdf/guide.pdf) · [Topic downloads](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.1) · [Reproduce the examples](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/reproduce.md) · [![Reproduction checks for cycle-current-synthesis](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-[Identical records](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [Fixed affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [Observation time](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [Reproduction guide](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [Adversarial checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [Release v0.3](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3)
+**[How few states can produce the current?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/size.md)**<br>
+A longer ring can use fewer states overall. For one set of four cumulants, the shortest feasible ring needs 42 sites and 29 extra states. A ring with 46 sites and 12 leaves brings the total down to 58. In a separate example a limit on escape rates raises the minimum from five to seven.
 
-[Minimum total · v0.2](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [State-count checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [Ring length and affinity · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [Inverse problem](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [Family example](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [Checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [![Reproduction checks for cycle-current-synthesis](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
+[Ring length and affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [Minimum total](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [Fixed affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [Size ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/size.zip)
+
+**[Can two different networks look identical?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/topology.md)**<br>
+A six-state network with two cycles and a seven-state network with one cycle give the same law for all observed crossing times and signs in every stationary window. Each is minimal under its own topology constraint.
+
+[Identical records](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [Exact rates](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/fixed/data/marked-pair.json) · [Topology ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/topology.zip)
+
+**[How long must a winding current be observed?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/time.md)**<br>
+Let $T$ bound the mean return time from each branch state. In a test at fixed error the duration grows as $T^2$ when the smaller candidate really has at most six states. It grows as $T^4$ when only four cumulants need a six-state explanation.
+
+[Observation time](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [Adversarial checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [Time ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/time.zip)
+
+<details>
+<summary>Original versions and calculation details</summary>
+
+[Later studies](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [v0.3 archive](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3) · [Minimum checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [Inverse problem](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [Worked example](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [First paper checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py)
+
+</details>
+
+---
 
 **[How many states do three passage statistics reveal together?](https://github.com/R1kieL/ring-passage-cumulants)**<br>
 The manuscript gives sharp upper and lower bounds on scaled entropy first-passage skewness and excess kurtosis for every finite bidirectional Markov ring at positive cycle affinity. In a six-state example, any pair among normalized variance, scaled skewness and scaled excess kurtosis fits a three-state ring. All three together rule out every ring with five or fewer states.
