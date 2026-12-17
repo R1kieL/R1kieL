@@ -16,6 +16,10 @@
 **[从一条边的电流可以反推多少个隐藏状态？](https://github.com/R1kieL/cycle-current-synthesis)**<br>
 在环上接可逆树时，第一篇用矩问题判断给定的电流累积量能否实现。第二篇研究驱动力可选时，全图最少需要多少状态。以 $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,1/100,-3/20)$ 为例，最短环有 42 个位置，还要 29 个支路状态。把环加长到 46 个位置，只要再挂 12 片叶子，总数就降到了最低的 58 态。
 
+v0.3 新增三篇工作稿。一对网络在所有稳态时间窗内产生完全相同的记录分布，允许任意拓扑时最少六态，限制为单环则最少七态。另一例中，固定亲和力后再限制每态的总离开速率，最小规模从五态升至七态。第三篇研究有限观测。在给定的判别问题中，若各支路回到环上的平均用时不超过 $T$，小网络确实最多六态时需要 $T^2$ 量级的观测时间。若只要求前四阶累积量存在六态解释，所需时间升至 $T^4$ 量级。
+
+[同一记录分布的两种最小网络](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [固定亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [观测时间](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [三稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [对抗性审查](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [v0.3 发布包](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3)
+
 [最少总状态数 · v0.2](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [最少总数复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [环长与亲和力 · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [特例复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [完整复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[三个首达时间统计量合起来，能识别多少个状态？](https://github.com/R1kieL/ring-passage-cumulants)**<br>
