@@ -8,10 +8,15 @@
 
 ## 环上的电流与熵首达时间
 
-**[绕行电流的第三阶累积量何时能与均值异号？](https://github.com/R1kieL/ring-winding-cumulants)**<br>
-在双向马尔可夫单环中，若长时间净绕行数的第三阶累积量与平均电流异号，系统至少有七个状态，整圈亲和力必须超过 $2\pi$。固定为七态时，变号门槛约为 21.48864。稿件还给出了两个高阶电流累积量比值的闭凸包。
+**[什么样的高阶电流涨落能来自同一个纯环？](https://github.com/R1kieL/ring-winding-cumulants)**<br>
+第一篇给出双向马尔可夫环的闭凸包与变号阈值。第二篇刻画单个纯环的完整可达区域。以 $C_j$ 表示净绕行数的长时间累积量率，当 $C_3/C_1=0$ 时，$C_4/C_2$ 的上确界约为 0.04196136。有限正速率只允许两个边界点。
 
-[英文论文 · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [有理数证书与变号阈值复核](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+[完整区域 · v0.2](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/output/pdf/region.pdf) · [凸包与阈值 · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [精确判定](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/exact.py) · [阈值复核](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[从一条边的电流可以反推多少个隐藏状态？](https://github.com/R1kieL/cycle-current-synthesis)**<br>
+允许在环上任意位置接可逆树时，有限阶累积量的可行性可用矩问题检验。以 $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,0,-0.18)$ 为例，至少需要 103 个环点。若要让全图状态最少，则需要 131 态，其中 110、111 或 112 态在环上。文中另分析有限观测的局限。
+
+[英文论文 · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [最少状态数](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [完整复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[三个首达时间统计量合起来，能识别多少个状态？](https://github.com/R1kieL/ring-passage-cumulants)**<br>
 对整圈亲和力为正的任意有限双向马尔可夫单环，稿件给出了大阈值极限下熵首达时间的缩放偏度和缩放超额峰度的锐界。在一个六态例子中，归一化方差、缩放偏度、缩放超额峰度任取两项都能由某个三态环解释，三项合起来却能排除所有五态及以下的环。

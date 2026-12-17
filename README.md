@@ -8,10 +8,15 @@ The manuscripts are unsigned and were developed with OpenAI Codex. Each entry pa
 
 ## Currents and entropy first passage on a ring
 
-**[When can a current’s third cumulant have the opposite sign to its mean?](https://github.com/R1kieL/ring-winding-cumulants)**<br>
-On a bidirectional Markov ring, opposite signs of the third long-time winding cumulant and the mean current require at least seven states and a cycle affinity above $2\pi$. For seven states the threshold is about 21.48864. The manuscript also determines the closed convex hull of two higher current cumulant ratios.
+**[Which current fluctuations can one bare ring produce?](https://github.com/R1kieL/ring-winding-cumulants)**<br>
+The first paper gives the convex hull and sign thresholds for bidirectional Markov rings. The second determines the exact attainable region. For long-time winding cumulant rates $C_j$, the supremum of $C_4/C_2$ at $C_3/C_1=0$ is about 0.04196136. Only two boundary points occur at finite positive rates.
 
-[Paper · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [Rational certificates and sign thresholds](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [![Build status for ring-winding-cumulants](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+[Exact region · v0.2](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/output/pdf/region.pdf) · [Hull and thresholds · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [Exact decisions](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/exact.py) · [Threshold checks](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [![Reproduction checks for ring-winding-cumulants](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[How many states can one current reveal?](https://github.com/R1kieL/cycle-current-synthesis)**<br>
+With reversible trees attached to the ring, a moment test characterizes any finite list of current cumulants. The ratios $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,0,-0.18)$ require at least 103 ring sites. The smallest network has 131 states, with 110, 111 or 112 on the ring. The paper also studies limitations of finite records.
+
+[Paper · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [Inverse problem](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [State counts](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [Checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [![Reproduction checks for cycle-current-synthesis](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[How many states do three passage statistics reveal together?](https://github.com/R1kieL/ring-passage-cumulants)**<br>
 The manuscript gives sharp upper and lower bounds on scaled entropy first-passage skewness and excess kurtosis for every finite bidirectional Markov ring at positive cycle affinity. In a six-state example, any pair among normalized variance, scaled skewness and scaled excess kurtosis fits a three-state ring. All three together rule out every ring with five or fewer states.
