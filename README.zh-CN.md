@@ -99,7 +99,14 @@
 **[只看一个信号的两个自关联值，能推断多少隐藏驱动？](https://github.com/R1kieL/two-lag-markov-affinity)**<br>
 即使单个信号正放倒放没有区别，两个自关联值仍可能揭示底层马尔可夫网络的驱动。第一篇从 $d=\rho(h)^2-\rho(2h)>0$ 给出最大环路亲和力的最优下界。第二篇固定 $0<r=\rho(h)<1$，让 $d$ 趋于零。即使允许隐藏状态数不断增长，也只有在 $r=1/e$ 时才能逼近算子给出的首项下界。
 
-[九页入门稿 · v0.1](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/output/pdf/sharp_gap.pdf) · [取等定理](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/output/pdf/rigidity.pdf) · [复核与算例](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/README.md) · [构建记录](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml?query=branch%3Amain)
+[38 页双篇读本 · v0.2](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.2/output/pdf/readers/two-lags.pdf) · [两篇论文与复核代码（ZIP）](https://github.com/R1kieL/two-lag-markov-affinity/releases/download/v0.2/two-lags-core-v0.2.zip) · [按问题浏览](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.2/guide/README.md) · [构建记录](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+<details>
+<summary>原始论文与独立复核</summary>
+
+[九页入门稿 · v0.1](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/output/pdf/sharp_gap.pdf) · [取等定理](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/output/pdf/rigidity.pdf) · [复核与算例](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/README.md)
+
+</details>
 
 **[只看有限时滞的关联，能推断多少不可逆性？](https://github.com/R1kieL/finite-lag-correlation-asymmetry)**<br>
 在平稳的有限状态马尔可夫跳跃过程中，只要归一化分母非零，微观环路亲和力给出的关联不对称性上界对任意正时滞都成立。五状态环上的有理数界还证实，按固定间隔采样后，某条观测环路的亲和力可以超过原系统的微观环路亲和力。

@@ -99,7 +99,14 @@ With at least three particles the gas has a stationary distribution. As populati
 **[What can two autocorrelation lags reveal about hidden driving?](https://github.com/R1kieL/two-lag-markov-affinity)**<br>
 A scalar signal can look identical in reverse while two of its autocorrelations require driving in the hidden Markov network. The first paper gives the sharp lower bound on maximum cycle affinity from $d=\rho(h)^2-\rho(2h)>0$. When $r=\rho(h)$ is fixed between zero and one and $d$ tends to zero, the second finds that only $r=1/e$ permits the leading operator bound to be approached, even with arbitrarily many states.
 
-[Nine-page introduction · v0.1](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/output/pdf/sharp_gap.pdf) · [Equality theorem](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/output/pdf/rigidity.pdf) · [Checks and examples](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/README.md) · [![Reproduction checks for two-lag-markov-affinity](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml?query=branch%3Amain)
+[38-page reader · v0.2](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.2/output/pdf/readers/two-lags.pdf) · [Two papers with code (ZIP)](https://github.com/R1kieL/two-lag-markov-affinity/releases/download/v0.2/two-lags-core-v0.2.zip) · [Browse by question](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.2/guide/README.md) · [![Reproduction checks for two-lag-markov-affinity](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+<details>
+<summary>Original papers and standalone checks</summary>
+
+[Nine-page introduction · v0.1](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/output/pdf/sharp_gap.pdf) · [Equality theorem](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/output/pdf/rigidity.pdf) · [Checks and examples](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/README.md)
+
+</details>
 
 **[Irreversibility at finite observation lag](https://github.com/R1kieL/finite-lag-correlation-asymmetry)**<br>
 For stationary finite-state Markov jump processes, the manuscript derives the cycle-affinity bound on correlation asymmetry at every positive lag with nonzero normalization. Exact rational bounds on a five-state ring also show how a sampled cycle can exceed the microscopic affinity.
