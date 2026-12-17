@@ -2,7 +2,7 @@
 
 **English** · [简体中文](https://github.com/R1kieL/R1kieL/blob/main/README.zh-CN.md)
 
-How much thermodynamic driving can we infer from current fluctuations? How many hidden states can waiting times reveal? These projects also study repeated quantum measurements, search under restart, threshold crossings, and correlations that reveal irreversibility or hidden lattice order.
+How much thermodynamic driving can we infer from current fluctuations or the autocorrelation of a single signal? How many hidden states can waiting times reveal? These projects also study repeated quantum measurements, search under restart, threshold crossings, and correlations that reveal irreversibility or hidden lattice order.
 
 The manuscripts are unsigned and were developed with OpenAI Codex. Each entry pairs a versioned paper with the calculation that tests it. The badges link to numerical checks and paper builds on the default branch. Independent human peer review remains open.
 
@@ -72,6 +72,11 @@ With at least three particles the gas has a stationary distribution. As populati
 [Paper · v0.1](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/blob/v0.1/output/pdf/stationary_leader.pdf) · [Stationary occupation checks](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/blob/v0.1/verify.py) · [![Build status for when the first wall hit resets the gas](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 ## Correlations, irreversibility and hidden order
+
+**[What can two autocorrelation lags reveal about hidden driving?](https://github.com/R1kieL/two-lag-markov-affinity)**<br>
+A scalar signal can look identical in reverse while two of its autocorrelations require driving in the hidden Markov network. The first paper gives the sharp lower bound on maximum cycle affinity from $d=\rho(h)^2-\rho(2h)>0$. When $r=\rho(h)$ is fixed between zero and one and $d$ tends to zero, the second finds that only $r=1/e$ permits the leading operator bound to be approached, even with arbitrarily many states.
+
+[Nine-page introduction · v0.1](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/output/pdf/sharp_gap.pdf) · [Equality theorem](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/output/pdf/rigidity.pdf) · [Checks and examples](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/README.md) · [![Reproduction checks for two-lag-markov-affinity](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[Irreversibility at finite observation lag](https://github.com/R1kieL/finite-lag-correlation-asymmetry)**<br>
 For stationary finite-state Markov jump processes, the manuscript derives the cycle-affinity bound on correlation asymmetry at every positive lag with nonzero normalization. Exact rational bounds on a five-state ring also show how a sampled cycle can exceed the microscopic affinity.

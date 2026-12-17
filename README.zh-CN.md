@@ -2,7 +2,7 @@
 
 [English](https://github.com/R1kieL) · **简体中文**
 
-电流涨落能给热力学驱动力设定怎样的下界？从完成一次循环的用时中，能辨认出多少个隐藏状态？这里还收录了重复量子测量、重启搜索、随机信号首次越阈，以及通过关联探测不可逆性和隐藏晶格秩序的研究。
+从电流涨落或单个信号的自关联中，能推断多少热力学驱动？从完成一次循环的用时中，能辨认出多少个隐藏状态？这里还收录了重复量子测量、重启搜索、随机信号首次越阈，以及通过关联探测不可逆性和隐藏晶格秩序的研究。
 
 这些工作稿均未署名，推导、写作和代码开发有 OpenAI Codex 参与。每项研究都附有固定版本的英文论文和相应的复核代码。点击「构建记录」可查看默认分支的数值验证、论文编译及运行状态。各稿仍待独立人工同行评阅。
 
@@ -72,6 +72,11 @@
 [英文论文 · v0.1](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/blob/v0.1/output/pdf/stationary_leader.pdf) · [平稳分布与停留时间复核](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/first-passage-resetting-telegraph-gas/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 ## 关联、不可逆性与隐藏的秩序
+
+**[只看一个信号的两个自关联值，能推断多少隐藏驱动？](https://github.com/R1kieL/two-lag-markov-affinity)**<br>
+即使单个信号正放倒放没有区别，两个自关联值仍可能揭示底层马尔可夫网络的驱动。第一篇从 $d=\rho(h)^2-\rho(2h)>0$ 给出最大环路亲和力的最优下界。第二篇固定 $0<r=\rho(h)<1$，让 $d$ 趋于零。即使允许隐藏状态数不断增长，也只有在 $r=1/e$ 时才能逼近算子给出的首项下界。
+
+[九页入门稿 · v0.1](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/output/pdf/sharp_gap.pdf) · [取等定理](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/output/pdf/rigidity.pdf) · [复核与算例](https://github.com/R1kieL/two-lag-markov-affinity/blob/v0.1/followup/rigidity/README.md) · [构建记录](https://github.com/R1kieL/two-lag-markov-affinity/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[只看有限时滞的关联，能推断多少不可逆性？](https://github.com/R1kieL/finite-lag-correlation-asymmetry)**<br>
 在平稳的有限状态马尔可夫跳跃过程中，只要归一化分母非零，微观环路亲和力给出的关联不对称性上界对任意正时滞都成立。五状态环上的有理数界还证实，按固定间隔采样后，某条观测环路的亲和力可以超过原系统的微观环路亲和力。
