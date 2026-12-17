@@ -14,9 +14,9 @@
 [完整区域 · v0.2](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/output/pdf/region.pdf) · [凸包与阈值 · v0.1](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/output/pdf/winding.pdf) · [精确判定](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.2/boundary/exact.py) · [阈值复核](https://github.com/R1kieL/ring-winding-cumulants/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/ring-winding-cumulants/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[从一条边的电流可以反推多少个隐藏状态？](https://github.com/R1kieL/cycle-current-synthesis)**<br>
-允许在环上任意位置接可逆树时，有限阶累积量的可行性可用矩问题检验。以 $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,0,-0.18)$ 为例，至少需要 103 个环点。若要让全图状态最少，则需要 131 态，其中 110、111 或 112 态在环上。文中另分析有限观测的局限。
+在环上接可逆树时，第一篇用矩问题判断给定的电流累积量能否实现。第二篇研究驱动力可选时，全图最少需要多少状态。以 $(C_2/C_1,C_3/C_1,C_4/C_2)=(1/4,1/100,-3/20)$ 为例，最短环有 42 个位置，还要 29 个支路状态。把环加长到 46 个位置，只要再挂 12 片叶子，总数就降到了最低的 58 态。
 
-[英文论文 · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [最少状态数](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [完整复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
+[最少总状态数 · v0.2](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [最少总数复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [环长与亲和力 · v0.1](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [特例复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [完整复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[三个首达时间统计量合起来，能识别多少个状态？](https://github.com/R1kieL/ring-passage-cumulants)**<br>
 对整圈亲和力为正的任意有限双向马尔可夫单环，稿件给出了大阈值极限下熵首达时间的缩放偏度和缩放超额峰度的锐界。在一个六态例子中，归一化方差、缩放偏度、缩放超额峰度任取两项都能由某个三态环解释，三项合起来却能排除所有五态及以下的环。
