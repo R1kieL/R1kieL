@@ -5,14 +5,16 @@
 一只分子钟需要几个隐藏状态？布朗粒子什么时候应该折返？量子测量中，为什么每一项都偏离目标，平均值却恰好命中？这里收录随机热力学、量子物理和应用概率的工作稿与可复算例子。
 
 <p align="center">
-<a href="https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf" title="十一态时钟 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/markov-ring-coherence/v0.1/reading/frontispiece.svg" alt="十一态时钟" width="18%"></a>
-<a href="https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="重置与势场 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/spatial-reset-search/v0.1/reading/frontispiece.svg" alt="重置与势场" width="18%"></a>
-<a href="https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf" title="五自旋星 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/qubit-star-entanglement/v0.1/reading/frontispiece.svg" alt="五自旋星" width="18%"></a>
-<a href="https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf" title="第八阶迹 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/higher-order-unbiased-measurements/v0.1/reading/frontispiece.svg" alt="第八阶迹" width="18%"></a>
-<a href="https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="纪录与回撤 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/record-reset-search/v0.1/reading/frontispiece.svg" alt="纪录与回撤" width="18%"></a>
+<a href="https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf" title="十一态时钟 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/markov-ring-coherence/v0.1/reading/frontispiece.svg" alt="十一态时钟" width="31%"></a>
+<a href="https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="重置与势场 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/spatial-reset-search/v0.1/reading/frontispiece.svg" alt="重置与势场" width="31%"></a>
+<a href="https://r1kiel.github.io/cycle-current-synthesis/" title="一条电流究竟能告诉我们什么？ · 英文交互导览"><img src="https://raw.githubusercontent.com/R1kieL/R1kieL/main/plates/winding-current.svg" alt="绕行电流与隐藏状态" width="31%"></a>
+<br>
+<a href="https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf" title="五自旋星 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/qubit-star-entanglement/v0.1/reading/frontispiece.svg" alt="五自旋星" width="31%"></a>
+<a href="https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="纪录与回撤 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/record-reset-search/v0.1/reading/frontispiece.svg" alt="纪录与回撤" width="31%"></a>
+<a href="https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf" title="第八阶迹 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/higher-order-unbiased-measurements/v0.1/reading/frontispiece.svg" alt="第八阶迹" width="31%"></a>
 </p>
 
-**五册英文图解**　从左到右依次是分子钟、空间重置、自旋星、高阶量子测量和纪录搜索。点击插图即可翻阅。每项研究还配有可下载的离线交互实验。
+**点击插图，翻阅六册英文导览。** 上排依次是分子钟、空间重置与绕行电流，下排是自旋星、纪录搜索与高阶量子测量。右上角的绕行电流可直接在线体验，六项研究都配有可下载的离线实验。
 
 这些工作稿均未署名，推导、写作和代码开发有 OpenAI Codex 参与。每项研究都附有固定版本的英文论文和相应的复核代码。点击「构建记录」可查看默认分支的数值验证、论文编译及运行状态。各稿仍待独立人工同行评阅。
 
@@ -32,27 +34,27 @@
 
 ---
 
-**[一条电流，三个问题](https://github.com/R1kieL/cycle-current-synthesis)** · [8 页英文图解](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/output/pdf/guide.pdf) · [按方向下载](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.1) · [复现实验](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/reproduce.md) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
+**[一条电流，三个问题](https://github.com/R1kieL/cycle-current-synthesis)** · [英文交互导览](https://r1kiel.github.io/cycle-current-synthesis/) · [8 页英文图解](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/output/pdf/guide.pdf) · [按方向下载](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.2) · [复现实验](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/reproduce.md) · [构建记录](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-**[给定电流涨落，最少需要多少个状态？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/size.md)**<br>
+**[给定电流涨落，最少需要多少个状态？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/size.md)**<br>
 环长一点，总状态数反而能少一些。在一组给定前四阶累积量的例子中，最短环有 42 个站点，还要 29 个支路状态。把环加长到 46 站，只需再挂 12 片叶子，总数就降到最低的 58 态。另一例中，限制总离开速率会把最小规模从五态提高到七态。
 
-[环长与亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [最少总状态数](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [固定亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [状态数资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/size.zip)
+[环长与亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [最少总状态数](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [固定亲和力](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [状态数资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.2/size.zip)
 
-**[两个不同的网络，能产生完全相同的观测规律吗？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/topology.md)**<br>
+**[两个不同的网络，能产生完全相同的观测规律吗？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/topology.md)**<br>
 只观察一个通道，六态双环与七态单环在任意长度的稳态窗口中，跨越时刻和方向的联合分布完全一致。允许任意拓扑时最少六态，限定带树单环时最少七态。
 
-[完整记录与拓扑](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [精确速率](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/fixed/data/marked-pair.json) · [拓扑资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/topology.zip)
+[完整记录与拓扑](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [精确速率](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/fixed/data/marked-pair.json) · [拓扑资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.2/topology.zip)
 
-**[要观察多久才能区分隐藏结构？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/time.md)**<br>
+**[要观察多久才能区分隐藏结构？](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/time.md)**<br>
 设每个支路状态回到环上的平均用时不超过 $T$。在给定的判别问题中，若小网络实际最多六态，达到固定错误率需要 $T^2$ 量级的观测时间。若只要求前四阶累积量能用六态解释，所需时间升至 $T^4$ 量级。
 
-[观测时间](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [对抗性审查](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [观测时间资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/time.zip)
+[观测时间](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [对抗性审查](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [观测时间资料包](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.2/time.zip)
 
 <details>
 <summary>原始版本与计算细节</summary>
 
-[三稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [v0.3 发布包](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3) · [最少总数复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [特例复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [初稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py)
+[三稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [v0.3 发布包](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3) · [v0.3.1 原版导览](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.1) · [最少总数复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [反推与构造](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [特例复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [初稿复核](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py)
 
 </details>
 

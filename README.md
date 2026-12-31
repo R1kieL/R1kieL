@@ -5,14 +5,16 @@
 How many hidden states does a molecular clock need? When should a Brownian particle turn back? How can every quantum measurement sum miss a target while the average trace hits it? These working papers explore stochastic thermodynamics, quantum physics and applied probability through examples you can check.
 
 <p align="center">
-<a href="https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf" title="An eleven-state clock · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/markov-ring-coherence/v0.1/reading/frontispiece.svg" alt="An eleven-state clock" width="18%"></a>
-<a href="https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="A search with returns · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/spatial-reset-search/v0.1/reading/frontispiece.svg" alt="A search with returns" width="18%"></a>
-<a href="https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf" title="A star of five spins · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/qubit-star-entanglement/v0.1/reading/frontispiece.svg" alt="A star of five spins" width="18%"></a>
-<a href="https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf" title="The eighth moment · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/higher-order-unbiased-measurements/v0.1/reading/frontispiece.svg" alt="The eighth moment" width="18%"></a>
-<a href="https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="A record and a retreat · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/record-reset-search/v0.1/reading/frontispiece.svg" alt="A record and a retreat" width="18%"></a>
+<a href="https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf" title="An eleven-state clock · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/markov-ring-coherence/v0.1/reading/frontispiece.svg" alt="An eleven-state clock" width="31%"></a>
+<a href="https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="A search with returns · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/spatial-reset-search/v0.1/reading/frontispiece.svg" alt="A search with returns" width="31%"></a>
+<a href="https://r1kiel.github.io/cycle-current-synthesis/" title="What can one current reveal? · Interactive guide"><img src="https://raw.githubusercontent.com/R1kieL/R1kieL/main/plates/winding-current.svg" alt="Winding currents and hidden states" width="31%"></a>
+<br>
+<a href="https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf" title="A star of five spins · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/qubit-star-entanglement/v0.1/reading/frontispiece.svg" alt="A star of five spins" width="31%"></a>
+<a href="https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="A record and a retreat · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/record-reset-search/v0.1/reading/frontispiece.svg" alt="A record and a retreat" width="31%"></a>
+<a href="https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf" title="The eighth moment · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/higher-order-unbiased-measurements/v0.1/reading/frontispiece.svg" alt="The eighth moment" width="31%"></a>
 </p>
 
-**Five illustrated guides.** Select a plate to read about clocks, spatial resetting, spin stars, quantum measurements or record-based search. Each experiment runs offline after download.
+**Select a plate to open its guide.** The top row covers molecular clocks, spatial resetting and an interactive winding-current experiment. Below are spin stars, record-based search and quantum measurements. All six experiments work offline after download.
 
 The manuscripts are unsigned and were developed with OpenAI Codex. Each entry pairs a versioned paper with the calculation that tests it. The badges link to numerical checks and paper builds on the default branch. Independent human peer review remains open.
 
@@ -32,27 +34,27 @@ The first paper gives the convex hull and sign thresholds for bidirectional Mark
 
 ---
 
-**[One current, three questions](https://github.com/R1kieL/cycle-current-synthesis)** · [8-page illustrated guide](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/output/pdf/guide.pdf) · [Topic downloads](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.1) · [Reproduce the examples](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/reproduce.md) · [![Reproduction checks for cycle-current-synthesis](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
+**[One current, three questions](https://github.com/R1kieL/cycle-current-synthesis)** · [Interactive guide](https://r1kiel.github.io/cycle-current-synthesis/) · [8-page illustrated guide](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/output/pdf/guide.pdf) · [Topic downloads](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.2) · [Reproduce the examples](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/reproduce.md) · [![Reproduction checks for cycle-current-synthesis](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/cycle-current-synthesis/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-**[How few states can produce the current?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/size.md)**<br>
+**[How few states can produce the current?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/size.md)**<br>
 A longer ring can use fewer states overall. For one set of four cumulants, the shortest feasible ring needs 42 sites and 29 extra states. A ring with 46 sites and 12 leaves brings the total down to 58. In a separate example a limit on escape rates raises the minimum from five to seven.
 
-[Ring length and affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [Minimum total](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [Fixed affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [Size ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/size.zip)
+[Ring length and affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/output/pdf/synthesis.pdf) · [Minimum total](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/output/pdf/minimum.pdf) · [Fixed affinity](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/fixed.pdf) · [Size ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.2/size.zip)
 
-**[Can two different networks look identical?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/topology.md)**<br>
+**[Can two different networks look identical?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/topology.md)**<br>
 A six-state network with two cycles and a seven-state network with one cycle give the same law for all observed crossing times and signs in every stationary window. Each is minimal under its own topology constraint.
 
-[Identical records](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [Exact rates](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/fixed/data/marked-pair.json) · [Topology ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/topology.zip)
+[Identical records](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/invisible.pdf) · [Exact rates](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/fixed/data/marked-pair.json) · [Topology ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.2/topology.zip)
 
-**[How long must a winding current be observed?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.1/reading/time.md)**<br>
+**[How long must a winding current be observed?](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3.2/reading/time.md)**<br>
 Let $T$ bound the mean return time from each branch state. In a test at fixed error the duration grows as $T^2$ when the smaller candidate really has at most six states. It grows as $T^4$ when only four cumulants need a six-state explanation.
 
-[Observation time](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [Adversarial checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [Time ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.1/time.zip)
+[Observation time](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/output/pdf/sampling.pdf) · [Adversarial checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/REVIEW.md) · [Time ZIP](https://github.com/R1kieL/cycle-current-synthesis/releases/download/v0.3.2/time.zip)
 
 <details>
 <summary>Original versions and calculation details</summary>
 
-[Later studies](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [v0.3 archive](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3) · [Minimum checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [Inverse problem](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [Worked example](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [First paper checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py)
+[Later studies](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.3/fixed/README.md) · [v0.3 archive](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3) · [v0.3.1 guide](https://github.com/R1kieL/cycle-current-synthesis/releases/tag/v0.3.1) · [Minimum checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.2/minimum/README.md) · [Inverse problem](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/cycle.py) · [Worked example](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/budget.py) · [First paper checks](https://github.com/R1kieL/cycle-current-synthesis/blob/v0.1/verify.py)
 
 </details>
 
