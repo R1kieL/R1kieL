@@ -2,11 +2,28 @@
 
 **English** · [简体中文](https://github.com/R1kieL/R1kieL/blob/main/README.zh-CN.md)
 
-How much thermodynamic driving can we infer from current fluctuations or the autocorrelation of a single signal? How many hidden states can waiting times reveal? These projects also study repeated quantum measurements, search under restart, threshold crossings, and correlations that reveal irreversibility or hidden lattice order.
+How many hidden states does a molecular clock need? When should a Brownian particle turn back? How can every quantum measurement sum miss a target while the average trace hits it? These working papers explore stochastic thermodynamics, quantum physics and applied probability through examples you can check.
+
+<p align="center">
+<a href="https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf" title="An eleven-state clock · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/markov-ring-coherence/v0.1/reading/frontispiece.svg" alt="An eleven-state clock" width="18%"></a>
+<a href="https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="A search with returns · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/spatial-reset-search/v0.1/reading/frontispiece.svg" alt="A search with returns" width="18%"></a>
+<a href="https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf" title="A star of five spins · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/qubit-star-entanglement/v0.1/reading/frontispiece.svg" alt="A star of five spins" width="18%"></a>
+<a href="https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf" title="The eighth moment · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/higher-order-unbiased-measurements/v0.1/reading/frontispiece.svg" alt="The eighth moment" width="18%"></a>
+<a href="https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="A record and a retreat · Illustrated guide"><img src="https://raw.githubusercontent.com/R1kieL/record-reset-search/v0.1/reading/frontispiece.svg" alt="A record and a retreat" width="18%"></a>
+</p>
+
+**Five illustrated guides.** Select a plate to read about clocks, spatial resetting, spin stars, quantum measurements or record-based search. Each experiment runs offline after download.
 
 The manuscripts are unsigned and were developed with OpenAI Codex. Each entry pairs a versioned paper with the calculation that tests it. The badges link to numerical checks and paper builds on the default branch. Independent human peer review remains open.
 
-## Currents and entropy first passage on a ring
+## Currents, clocks and entropy first passage on a ring
+
+**[How small can a molecular clock be?](https://github.com/R1kieL/markov-ring-coherence)** · [11-page guide](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+On a bidirectional Markov ring the slowest nonstationary pair $-1\pm2i$ requires at least seven states. An entropy production budget of five raises the minimum to eleven. The cost follows a different law when the angular frequency falls below the decay rate.
+
+[Coherence bound](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/output/pdf/coherence.pdf) · [Fixed size](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/output/pdf/finite.pdf) · [Weak oscillations](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/output/pdf/low.pdf) · [Clock calculator · HTML](https://github.com/R1kieL/markov-ring-coherence/releases/download/v0.1/experiment.html) · [Reproduce](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/reproduce.md) · [v0.1 · Files](https://github.com/R1kieL/markov-ring-coherence/releases/tag/v0.1) · [![Reproduction checks for markov-ring-coherence](https://github.com/R1kieL/markov-ring-coherence/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/markov-ring-coherence/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+---
 
 **[Which current fluctuations can one bare ring produce?](https://github.com/R1kieL/ring-winding-cumulants)**<br>
 The first paper gives the convex hull and sign thresholds for bidirectional Markov rings. The second determines the exact attainable region. For long-time winding cumulant rates $C_j$, the supremum of $C_4/C_2$ at $C_3/C_1=0$ is about 0.04196136. Only two boundary points occur at finite positive rates.
@@ -58,7 +75,17 @@ At fixed positive affinity, the large-threshold skewness has a sharp four-branch
 
 [Paper · v0.1](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/output/pdf/four_state_skewness.pdf) · [Spectral and lifted-chain checks](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/verify.py) · [![Build status for four-state-entropy-passage](https://github.com/R1kieL/four-state-entropy-passage/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/four-state-entropy-passage/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-## Monitored quantum dynamics
+## Quantum measurements, entanglement and dynamics
+
+**[Can four neighbors beat Heisenberg exchange?](https://github.com/R1kieL/qubit-star-entanglement)** · [10-page guide](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+One integer matrix on a five-qubit star beats the Heisenberg entanglement gap at fixed single-bond width when local fields are allowed. Hold the whole-star width fixed and Heisenberg stays optimal. Two companion papers treat uniform fields and thermal entanglement.
+
+[Star bounds](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/output/pdf/stars.pdf) · [Uniform fields](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/output/pdf/field.pdf) · [Thermal limits](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/output/pdf/temperature.pdf) · [Bond explorer · HTML](https://github.com/R1kieL/qubit-star-entanglement/releases/download/v0.1/experiment.html) · [Reproduce](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/reproduce.md) · [v0.1 · Files](https://github.com/R1kieL/qubit-star-entanglement/releases/tag/v0.1) · [![Reproduction checks for qubit-star-entanglement](https://github.com/R1kieL/qubit-star-entanglement/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/qubit-star-entanglement/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[What does the eighth moment see?](https://github.com/R1kieL/higher-order-unbiased-measurements)** · [9-page guide](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+In the eight-dimensional example of Designolle and Farkas, all four triples of measurements pass. For the four-setting sum, averaging 256 outcome strings hides the discrepancy at powers four and six. The eighth trace exceeds its target by $3/128$ on average.
+
+[Recognition and noise](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/output/pdf/unbiased.pdf) · [Pure-state obstruction](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/output/pdf/four.pdf) · [Trace explorer · HTML](https://github.com/R1kieL/higher-order-unbiased-measurements/releases/download/v0.1/experiment.html) · [Reproduce](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/reproduce.md) · [v0.1 · Files](https://github.com/R1kieL/higher-order-unbiased-measurements/releases/tag/v0.1) · [![Reproduction checks for higher-order-unbiased-measurements](https://github.com/R1kieL/higher-order-unbiased-measurements/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/higher-order-unbiased-measurements/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[Resolving three dark states in a finite observation window](https://github.com/R1kieL/three-dark-state-recurrence)**<br>
 Three slow decay rates determine the restarted and conditional mean return counts. In a four-level example with two pairs that split on different scales, the restart mean develops a plateau at two. The overall half width scales as $T^{-1/4}$ with the number of attempts per run.
@@ -66,6 +93,16 @@ Three slow decay rates determine the restarted and conditional mean return count
 [Paper · v0.1](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/output/pdf/three_dark_states.pdf) · [Measurement and renewal checks](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/verify.py) · [![Build status for three-dark-state-recurrence](https://github.com/R1kieL/three-dark-state-recurrence/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/three-dark-state-recurrence/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 ## Search and threshold crossing
+
+**[Can moving one target change which search is faster?](https://github.com/R1kieL/spatial-reset-search)** · [10-page guide](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+For symmetric target laws with finite positive optimal times, free spatial resetting saves at least 27.90% of the best static-potential mean time. With directional bias, two laws can have the same optimal potential time and opposite winners.
+
+[Optimal resetting](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/output/pdf/search.pdf) · [Directional bias](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/output/pdf/direction.pdf) · [Target experiment · HTML](https://github.com/R1kieL/spatial-reset-search/releases/download/v0.1/experiment.html) · [Reproduce](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/reproduce.md) · [v0.1 · Files](https://github.com/R1kieL/spatial-reset-search/releases/tag/v0.1) · [![Reproduction checks for spatial-reset-search](https://github.com/R1kieL/spatial-reset-search/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/spatial-reset-search/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[When should a Brownian searcher turn back?](https://github.com/R1kieL/record-reset-search)** · [8-page guide](https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+Only a positive lower bound on the target distance is known. With continuous observation and free instantaneous returns, the optimal worst-case mean time is about $0.956289$ in units of $a^2/D$, for a fixed target $a$ and diffusivity $D$. Each new record moves the return line.
+
+[Record policy](https://github.com/R1kieL/record-reset-search/blob/v0.1/output/pdf/records.pdf) · [Replay a path · HTML](https://github.com/R1kieL/record-reset-search/releases/download/v0.1/experiment.html) · [Reproduce](https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/reproduce.md) · [v0.1 · Files](https://github.com/R1kieL/record-reset-search/releases/tag/v0.1) · [![Reproduction checks for record-reset-search](https://github.com/R1kieL/record-reset-search/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/R1kieL/record-reset-search/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[One clock for an unknown target distance](https://github.com/R1kieL/brownian-renewal-resetting)**<br>
 For one-dimensional Brownian search with independent renewal timeouts, one clock guarantees a mean search time at most $4x^2/D$ for every target distance $x$ above a specified lower bound. The constant 4 is sharp. Time integrals and a spatial-kernel calculation test explicit clocks.
@@ -120,4 +157,4 @@ For a randomly shifted Bravais lattice with independent, identically distributed
 
 ## Citing the work
 
-For a manuscript, each repository gives a title-first reference and an importable `CITATION.bib` pointing to the tagged PDF. For its verification code, **Cite this repository** provides a versioned software citation. The manuscripts and original figures carry CC BY 4.0, and the Python code carries MIT.
+For a manuscript, each repository gives a title-first reference and an importable `CITATION.bib` pointing to the tagged PDF. For its verification code, **Cite this repository** provides a versioned software citation. The manuscripts and original figures carry CC BY 4.0. The Python code carries MIT. Each repository describes the terms for other materials.

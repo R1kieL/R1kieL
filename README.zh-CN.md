@@ -2,11 +2,28 @@
 
 [English](https://github.com/R1kieL) · **简体中文**
 
-从电流涨落或单个信号的自关联中，能推断多少热力学驱动？从完成一次循环的用时中，能辨认出多少个隐藏状态？这里还收录了重复量子测量、重启搜索、随机信号首次越阈，以及通过关联探测不可逆性和隐藏晶格秩序的研究。
+一只分子钟需要几个隐藏状态？布朗粒子什么时候应该折返？量子测量中，为什么每一项都偏离目标，平均值却恰好命中？这里收录随机热力学、量子物理和应用概率的工作稿与可复算例子。
+
+<p align="center">
+<a href="https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf" title="十一态时钟 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/markov-ring-coherence/v0.1/reading/frontispiece.svg" alt="十一态时钟" width="18%"></a>
+<a href="https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="重置与势场 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/spatial-reset-search/v0.1/reading/frontispiece.svg" alt="重置与势场" width="18%"></a>
+<a href="https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf" title="五自旋星 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/qubit-star-entanglement/v0.1/reading/frontispiece.svg" alt="五自旋星" width="18%"></a>
+<a href="https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf" title="第八阶迹 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/higher-order-unbiased-measurements/v0.1/reading/frontispiece.svg" alt="第八阶迹" width="18%"></a>
+<a href="https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf" title="纪录与回撤 · 英文图解"><img src="https://raw.githubusercontent.com/R1kieL/record-reset-search/v0.1/reading/frontispiece.svg" alt="纪录与回撤" width="18%"></a>
+</p>
+
+**五册英文图解**　从左到右依次是分子钟、空间重置、自旋星、高阶量子测量和纪录搜索。点击插图即可翻阅。每项研究还配有可下载的离线交互实验。
 
 这些工作稿均未署名，推导、写作和代码开发有 OpenAI Codex 参与。每项研究都附有固定版本的英文论文和相应的复核代码。点击「构建记录」可查看默认分支的数值验证、论文编译及运行状态。各稿仍待独立人工同行评阅。
 
-## 环上的电流与熵首达时间
+## 环上的电流、分子钟与熵首达时间
+
+**[一只分子钟最少要几个状态？](https://github.com/R1kieL/markov-ring-coherence)** · [11 页英文图解](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+双向马尔可夫环上，最慢的非稳态特征值对为 $-1\pm2i$ 时，谱角要求至少七态。若每单位时间的熵产生不超过 5，最少就要十一态。角频率低于衰减率时，最优代价又有不同的规律。
+
+[相干与耗散](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/output/pdf/coherence.pdf) · [有限规模](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/output/pdf/finite.pdf) · [弱振荡](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/output/pdf/low.pdf) · [时钟计算器 · HTML](https://github.com/R1kieL/markov-ring-coherence/releases/download/v0.1/experiment.html) · [复核方法](https://github.com/R1kieL/markov-ring-coherence/blob/v0.1/reading/reproduce.md) · [v0.1 · 下载](https://github.com/R1kieL/markov-ring-coherence/releases/tag/v0.1) · [构建记录](https://github.com/R1kieL/markov-ring-coherence/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+---
 
 **[什么样的高阶电流涨落能来自同一个纯环？](https://github.com/R1kieL/ring-winding-cumulants)**<br>
 第一篇给出双向马尔可夫环的闭凸包与变号阈值。第二篇刻画单个纯环的完整可达区域。以 $C_j$ 表示净绕行数的长时间累积量率，当 $C_3/C_1=0$ 时，$C_4/C_2$ 的上确界约为 0.04196136。有限正速率只允许两个边界点。
@@ -58,7 +75,17 @@
 
 [英文论文 · v0.1](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/output/pdf/four_state_skewness.pdf) · [谱公式与提升链复核](https://github.com/R1kieL/four-state-entropy-passage/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/four-state-entropy-passage/actions/workflows/reproduce.yml?query=branch%3Amain)
 
-## 重复测量下的量子动力学
+## 量子测量、纠缠与动力学
+
+**[四个邻居能胜过海森堡交换吗？](https://github.com/R1kieL/qubit-star-entanglement)** · [10 页英文图解](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+中心和四个邻居组成一颗五自旋星。允许局域场、固定单键谱宽时，一个整数矩阵就能使纠缠能隙超过海森堡基准。固定整颗星的谱宽时，海森堡仍最优。两篇伴随论文讨论均匀场与热纠缠。
+
+[星形图的界](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/output/pdf/stars.pdf) · [均匀磁场](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/output/pdf/field.pdf) · [热纠缠阈值](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/output/pdf/temperature.pdf) · [切换能量尺度 · HTML](https://github.com/R1kieL/qubit-star-entanglement/releases/download/v0.1/experiment.html) · [复核方法](https://github.com/R1kieL/qubit-star-entanglement/blob/v0.1/reading/reproduce.md) · [v0.1 · 下载](https://github.com/R1kieL/qubit-star-entanglement/releases/tag/v0.1) · [构建记录](https://github.com/R1kieL/qubit-star-entanglement/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[第八阶看见了什么？](https://github.com/R1kieL/higher-order-unbiased-measurements)** · [9 页英文图解](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+在 Designolle 和 Farkas 的八维例子中，任取三台测量装置都满足条件。选定四个结果，把对应投影加成矩阵 S。对 256 串标签分别求平均，S 的四次迹和六次迹都恰好命中目标，八次迹却高出 $3/128$。
+
+[识别与噪声](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/output/pdf/unbiased.pdf) · [纯态障碍](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/output/pdf/four.pdf) · [逐串查看迹 · HTML](https://github.com/R1kieL/higher-order-unbiased-measurements/releases/download/v0.1/experiment.html) · [复核方法](https://github.com/R1kieL/higher-order-unbiased-measurements/blob/v0.1/reading/reproduce.md) · [v0.1 · 下载](https://github.com/R1kieL/higher-order-unbiased-measurements/releases/tag/v0.1) · [构建记录](https://github.com/R1kieL/higher-order-unbiased-measurements/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[有限次数的测量怎样分辨三个暗态？](https://github.com/R1kieL/three-dark-state-recurrence)**<br>
 三个慢衰减率共同决定重启后的平均返回次数和窗口内成功时的条件平均。在一个四能级模型中，两对相位以不同尺度分裂，重启均值从 1 升至 2，出现平台后再升至 4。若每轮最多测量 $T$ 次，整条凹陷的半宽按 $T^{-1/4}$ 缩小。
@@ -66,6 +93,16 @@
 [英文论文 · v0.1](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/output/pdf/three_dark_states.pdf) · [直接测量与量子更新方程复核](https://github.com/R1kieL/three-dark-state-recurrence/blob/v0.1/verify.py) · [构建记录](https://github.com/R1kieL/three-dark-state-recurrence/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 ## 搜索与首次越阈
+
+**[改变目标分布，能让两种搜索的胜负反转吗？](https://github.com/R1kieL/spatial-reset-search)** · [10 页英文图解](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+目标只抽一次，位置保持不变。对称分布下，若最优平均时间有限且为正，允许依位置免费瞬时重置至少能比最优静态势场节省 27.90%。方向有偏时，两个目标分布的最优势场耗时可以完全相同，赢家却恰好相反。
+
+[重置与势场](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/output/pdf/search.pdf) · [方向偏置](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/output/pdf/direction.pdf) · [移动目标 · HTML](https://github.com/R1kieL/spatial-reset-search/releases/download/v0.1/experiment.html) · [复核方法](https://github.com/R1kieL/spatial-reset-search/blob/v0.1/reading/reproduce.md) · [v0.1 · 下载](https://github.com/R1kieL/spatial-reset-search/releases/tag/v0.1) · [构建记录](https://github.com/R1kieL/spatial-reset-search/actions/workflows/reproduce.yml?query=branch%3Amain)
+
+**[布朗搜索者何时应该折返？](https://github.com/R1kieL/record-reset-search)** · [8 页英文图解](https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/output/pdf/guide.pdf)<br>
+目标固定在未知位置 $a$，只知道距离有一个正的下界。设扩散系数为 $D$，允许连续观察并免费瞬时重置。即使按最不利的目标位置计算，最佳策略也能把平均搜索时间控制在约 $0.956289\,a^2/D$ 以内。回撤线会随最远纪录升高。
+
+[纪录策略](https://github.com/R1kieL/record-reset-search/blob/v0.1/output/pdf/records.pdf) · [重放路径 · HTML](https://github.com/R1kieL/record-reset-search/releases/download/v0.1/experiment.html) · [复核方法](https://github.com/R1kieL/record-reset-search/blob/v0.1/reading/reproduce.md) · [v0.1 · 下载](https://github.com/R1kieL/record-reset-search/releases/tag/v0.1) · [构建记录](https://github.com/R1kieL/record-reset-search/actions/workflows/reproduce.yml?query=branch%3Amain)
 
 **[不知道目标有多远，该用怎样的重置时钟？](https://github.com/R1kieL/brownian-renewal-resetting)**<br>
 一个布朗粒子在直线上寻找固定目标，每轮搜索都独立抽取重置时间。给定目标距离的正下界后，可以选定同一个重置时钟，使每个允许距离 $x$ 的平均搜索时间都不超过 $4x^2/D$。其中 $D$ 是扩散系数，4 是能保证的最小常数。复核代码用时间积分和空间核两种方法计算搜索时间。
@@ -120,4 +157,4 @@
 
 ## 如何引用
 
-引用论文时，可导入相应仓库的 `CITATION.bib`。条目按论文题名引用，链接指向固定版本的英文 PDF。引用复核代码时，可从仓库的 **Cite this repository** 获取对应版本的 APA 或 BibTeX 条目。论文和原创图采用 CC BY 4.0 许可，Python 代码采用 MIT 许可。
+引用论文时，可导入相应仓库的 `CITATION.bib`。条目按论文题名引用，链接指向固定版本的英文 PDF。引用复核代码时，可从仓库的 **Cite this repository** 获取对应版本的 APA 或 BibTeX 条目。论文和原创图采用 CC BY 4.0 许可，Python 代码采用 MIT 许可。其他材料的许可见各仓库说明。
